@@ -289,6 +289,7 @@
 
 ## C++ 
 
+- [S12cybersecurity/RedNeuron](https://github.com/S12cybersecurity/RedNeuron) - RedNeuron - Framework Creator of Malware  focused in attacking Windows but created to execute framework in Linux 👾
 - [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) - A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
 - [OtterBrowser/otter-browser](https://github.com/OtterBrowser/otter-browser) - Otter Browser aims to recreate the best aspects of the classic Opera (12.x) UI using Qt5
 - [quickshell-mirror/quickshell](https://github.com/quickshell-mirror/quickshell) - Flexible toolkit for making desktop shells with QtQuick, for Wayland and X11
@@ -364,6 +365,7 @@
 
 ## CSS 
 
+- [Eratas/rapidfox](https://github.com/Eratas/rapidfox) - A highly structured and comprehensive performance guide for Firefox/Zen Browser users seeking peak responsiveness, efficiency and memory management optimized for 4GB, 8GB and 16GB RAM systems.
 - [JibsouX/firefox-proton-anti-nova-theme](https://github.com/JibsouX/firefox-proton-anti-nova-theme) - Restore Firefox's classic Proton UI and icons on Firefox Nova builds using userChrome.css and userContent.css.
 - [kilofox/firefox-minima](https://github.com/kilofox/firefox-minima) - Minimalist Firefox Theme inspired by qutebrowser
 - [snthcy/nightfox](https://github.com/snthcy/nightfox) - MacOS looking Firefox style using the Nightfall theme. + DuckDuckGo theme!
@@ -725,7 +727,7 @@
 - [charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all 💘
 - [opencode-ai/opencode](https://github.com/opencode-ai/opencode) - A powerful AI coding agent. Built for the terminal.
 - [tx3stn/pkb](https://github.com/tx3stn/pkb) - Config driven CLI to manage markdown files for a personal knowledge base.
-- [hmajid2301/OptiNix](https://github.com/hmajid2301/OptiNix) - A CLI tool written in go, for searching options in Nix. Mirrored from https://gitlab.com/hmajid2301/optinix
+- [hmajid2301/OptiNix](https://github.com/hmajid2301/OptiNix) - Mirror of https://forgejo.haseebmajid.dev/hmajid2301/optinix
 - [DBCDK/morph](https://github.com/DBCDK/morph) - NixOS deployment tool
 - [antonmedv/walk](https://github.com/antonmedv/walk) - Terminal file manager
 - [a-h/ollama2nix](https://github.com/a-h/ollama2nix) - Create a Nix expression for ollama repos.
@@ -746,7 +748,6 @@
 - [jetify-com/devbox](https://github.com/jetify-com/devbox) - Instant, easy, and predictable development environments
 - [jollheef/appvm](https://github.com/jollheef/appvm) - Nix-based app VMs
 - [ssleert/zfxtop](https://github.com/ssleert/zfxtop) - Simple top for linux with small UI in Go
-- [usememos/memos](https://github.com/usememos/memos) - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 - [cheshire137/gen-svgo-pattern](https://github.com/cheshire137/gen-svgo-pattern) - Generate Go code to create SVG patterns from a given SVG image.
 - [curusarn/resh](https://github.com/curusarn/resh) - RESH ❯❯ Contextual shell history for zsh and bash
 - [inancgumus/learngo](https://github.com/inancgumus/learngo) - ❤️ 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. 🚀 Learn Go by fixing 1000+ tiny programs.
@@ -955,7 +956,6 @@
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 - [luroden/xcvb](https://github.com/luroden/xcvb) - a super simple start page.
 - [jibolash/Eve](https://github.com/jibolash/Eve) - Ultra Minimal Single-page Jekyll Template for Building Personal Portfolio Websites
-- [honkit/honkit](https://github.com/honkit/honkit) - :book: HonKit is building beautiful books using Markdown - Fork of GitBook
 - [DopestTech/Dev-Folio](https://github.com/DopestTech/Dev-Folio) - 🔥 A collection of Free Portfolio templates for developers.
 - [jwasham/computer-science-flash-cards](https://github.com/jwasham/computer-science-flash-cards) - Mini website for testing both general CS knowledge and enforce coding practice and common algorithm/data structure memorization.
 - [website-templates/portfolio_one-page-template](https://github.com/website-templates/portfolio_one-page-template) - Free responsive one page portfolio template
@@ -1024,6 +1024,8 @@
 
 ## JavaScript 
 
+- [R3mia/Firefox-userChromejs](https://github.com/R3mia/Firefox-userChromejs) - userChromeJS / autoconfig.js and csshack
+- [veracruze/grandiose](https://github.com/veracruze/grandiose) - A Custom fx-autoconfig Firefox Theme with best of all worlds. Minimalism, maximalism and great levels of attention to detail and customization.
 - [BetelByte/SillyTavern-Card-Crafter](https://github.com/BetelByte/SillyTavern-Card-Crafter) - SillyTavern extension that generates character cards, lorebooks, and personas from a concept, with a slop-o-meter and remake tools.
 - [keepsanity/inSTead-extend](https://github.com/keepsanity/inSTead-extend) - A small extension to enhance swipes in SillyTavern.
 - [c8r/x0](https://github.com/c8r/x0) - Document & develop React components without breaking a sweat
@@ -1407,7 +1409,6 @@
 - [ibillingsley/HumbleNewTabPage](https://github.com/ibillingsley/HumbleNewTabPage) - New tab page extension for Chrome and Firefox
 - [DanaMW/userChrome.js](https://github.com/DanaMW/userChrome.js) - Scripts for the Firefox extension userChromeJS
 - [keymorph/notes](https://github.com/keymorph/notes) - Free browser-based app for writing and editing notes. One of the open-source tools from Keymorph, a UCF alumni dev collective.
-- [keymorph/polywidget](https://github.com/keymorph/polywidget) - A browser homepage replacement — a free dashboard of small utility widgets. One of the open-source tools from the Keymorph collective.
 - [rodydavis/material-icon-pack-stream-deck](https://github.com/rodydavis/material-icon-pack-stream-deck) - Material Design icons for the Stream Deck
 - [paperwm/PaperWM](https://github.com/paperwm/PaperWM) - Tiled scrollable window management for GNOME Shell
 - [DavidWells/advanced-markdown](https://github.com/DavidWells/advanced-markdown) - Learn about advanced markdown techniques
@@ -3328,6 +3329,7 @@
 
 ## Python 
 
+- [mindverse/Second-Me](https://github.com/mindverse/Second-Me) - Train your AI self, amplify you, bridge the world
 - [ConnorBaker/tune-nix-eval](https://github.com/ConnorBaker/tune-nix-eval) - Tune speed of Nix evaluation of a flake reference and attribute path with Optuna
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) - "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 - [hurmichov/pixel-eub](https://github.com/hurmichov/pixel-eub) - Experimental Tensor Pixel ROM Recovery utility: signed stages over USB serial, then fastboot verification.
@@ -3502,7 +3504,7 @@
 - [sickcodes/gpt-engineer](https://github.com/sickcodes/gpt-engineer) - Specify what you want it to build, the AI asks for clarification, and then builds it.
 - [kamilion/customizer](https://github.com/kamilion/customizer) - Ubuntu Live CD remastering tool
 - [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) - AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure
 - [DAVEinside/GenAI_Job_Fit](https://github.com/DAVEinside/GenAI_Job_Fit) - 
 - [TengHu/ActionWeaver](https://github.com/TengHu/ActionWeaver) - Make function calling with LLM easier
 - [roaldnefs/roaldnefs](https://github.com/roaldnefs/roaldnefs) - Personal GitHub Profile README that's automatically updated by GitHub Actions.
@@ -4530,7 +4532,7 @@
 - [bbqlinux/bbqmkiso](https://github.com/bbqlinux/bbqmkiso) - bbqmkiso modified from mkarchiso
 - [esotericnonsense/linux-raspberrypi4-aarch64](https://github.com/esotericnonsense/linux-raspberrypi4-aarch64) - AUR package to build a 64-bit rpi4 kernel
 - [eudaldgr/kiss-live](https://github.com/eudaldgr/kiss-live) - 📀 Script to build livecd iso for KISSLinux
-- [adjutant/archlinuxarm-installer](https://github.com/adjutant/archlinuxarm-installer) - Universal, automatic, pain-free installer for ArchLinux ARM
+- [annguyenfoss/archlinuxarm-installer](https://github.com/annguyenfoss/archlinuxarm-installer) - Universal, automatic, pain-free installer for ArchLinux ARM
 - [agners/archlinuxarm-docker](https://github.com/agners/archlinuxarm-docker) - Arch Linux ARM Docker images
 - [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) - 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources
 - [wrzlbrmft/arch-pi](https://github.com/wrzlbrmft/arch-pi) - A simple script automatically installing Arch Linux for the Raspberry Pi.
@@ -4672,6 +4674,7 @@
 
 ## TypeScript 
 
+- [usefolklore/folklore](https://github.com/usefolklore/folklore) - A decentralized cooperative memory & research layer for AI agents — collectively and cooperatively learning and advancing as a community.
 - [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) - Extract any website’s design system into tokens in seconds: logo, colors, typography, borders & more. One command.
 - [edgexhq/opbento](https://github.com/edgexhq/opbento) - Make your Github Profile modern and trendy !
 - [Mubelotix/SimRepo](https://github.com/Mubelotix/SimRepo) - Better Github Star History charts, and repository recommendation engine
@@ -4926,6 +4929,7 @@
 - [InterwebAlchemy/obsidian-ai-research-assistant](https://github.com/InterwebAlchemy/obsidian-ai-research-assistant) - Prompt Engineering Research Tool for AI APIs
 - [promptslab/Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) - This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc
 - [Aylur/gnome-extensions](https://github.com/Aylur/gnome-extensions) - Gnome Extensions
+- [usememos/memos](https://github.com/usememos/memos) - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 - [arifszn/gitprofile](https://github.com/arifszn/gitprofile) - 🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.
 - [maizzle/framework](https://github.com/maizzle/framework) - The modern email development framework.
 - [smakosh/next-portfolio-dev](https://github.com/smakosh/next-portfolio-dev) - A portfolio for developers (Next js version)
@@ -5055,6 +5059,7 @@
 - [raunofreiberg/ui-playbook](https://github.com/raunofreiberg/ui-playbook) - The documented collection of UI components 🤓
 - [laurent22/joplin](https://github.com/laurent22/joplin) - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
 - [storybookjs/storybook](https://github.com/storybookjs/storybook) - Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
+- [honkit/honkit](https://github.com/honkit/honkit) - :book: HonKit is building beautiful books using Markdown - Fork of GitBook
 - [peaceiris/actions-mdbook](https://github.com/peaceiris/actions-mdbook) - GitHub Actions for mdBook (rust-lang/mdBook) ⚡️ Setup mdBook quickly and build your site fast. Linux (Ubuntu), macOS, and Windows are supported.
 - [browniebroke/gatsby-image-gallery](https://github.com/browniebroke/gatsby-image-gallery) - Very basic gallery grid based on gatsby-image
 - [kremalicious/blog](https://github.com/kremalicious/blog) - 🍭 My blog kremalicious.com built with Astro + TypeScript. Neat.
