@@ -286,12 +286,11 @@
 - [dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers) - Cross-platform .NET sample microservices and container based application that runs on Linux Windows and macOS. Powered by .NET 7, Docker Containers and Azure Kubernetes Services. Supports Visual Studi
 - [ElevenPaths/FOCA](https://github.com/ElevenPaths/FOCA) - Tool to find metadata and hidden information in the documents.
 - [ppy/osu](https://github.com/ppy/osu) - rhythm is just a *click* away!
-- [0x7c13/Notepads](https://github.com/0x7c13/Notepads) - A modern, lightweight text editor with a minimalist design.
 - [ohhsodead/FileMasta](https://github.com/ohhsodead/FileMasta) - A search application to explore, discover and share online files
 
 ## C++ 
 
-- [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) - A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
+- [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) - Moved to noctalia-dev/pollen. A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animatio
 - [S12cybersecurity/RedNeuron](https://github.com/S12cybersecurity/RedNeuron) - RedNeuron - Framework Creator of Malware  focused in attacking Windows but created to execute framework in Linux 👾
 - [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) - A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
 - [OtterBrowser/otter-browser](https://github.com/OtterBrowser/otter-browser) - Otter Browser aims to recreate the best aspects of the classic Opera (12.x) UI using Qt5
@@ -347,6 +346,7 @@
 - [xournalpp/xournalpp](https://github.com/xournalpp/xournalpp) - Xournal++ is a handwriting notetaking software with PDF annotation support. Written in C++ with GTK3, supporting Linux (e.g. Ubuntu, Debian, Arch, SUSE), macOS and Windows 10. Supports pen input from 
 - [enkore/j4-dmenu-desktop](https://github.com/enkore/j4-dmenu-desktop) - A fast desktop menu
 - [lxqt/libqtxdg](https://github.com/lxqt/libqtxdg) - Qt implementation of freedesktop.org xdg specs
+- [0x7c13/Notepads](https://github.com/0x7c13/Notepads) - A modern, lightweight text editor with a minimalist design.
 - [lxqt/pcmanfm-qt](https://github.com/lxqt/pcmanfm-qt) - File manager and desktop icon manager (Qt port of PCManFM and libfm)
 - [lxqt/lxqt-globalkeys](https://github.com/lxqt/lxqt-globalkeys) - Daemon used to register global keyboard shortcuts
 - [tsujan/FeatherPad](https://github.com/tsujan/FeatherPad) - Lightweight Qt Plain-Text Editor for Linux
@@ -1031,6 +1031,7 @@
 
 ## JavaScript 
 
+- [adonais/iceweasel](https://github.com/adonais/iceweasel) - Iceweasel browser personal build version
 - [LingYuYue1/st-compatible-independent-rp-app-builder](https://github.com/LingYuYue1/st-compatible-independent-rp-app-builder) - Codex Skill for building ST-compatible independent RP applications.
 - [CasualAutopsy/SillyTavern-STscript-DOM-Utils](https://github.com/CasualAutopsy/SillyTavern-STscript-DOM-Utils) - 
 - [aph-browser/aph](https://github.com/aph-browser/aph) - Aph is a workspaces-first web browser built on Mozilla Firefox.  It features native workspace switching, Multi-Account Container bindings,  automatic domain routing, vertical tabs, and built-in tab ar
@@ -2918,7 +2919,7 @@
 - [alphatrait/100000-ai-prompts-by-contentifyai](https://github.com/alphatrait/100000-ai-prompts-by-contentifyai) - Welcome to the ChatGPT Prompts Library! This repository contains a diverse collection of over 100,000 prompts tailored for ChatGPT. Our prompts cover a wide range of topics, including marketing, busin
 - [PriorityInterrupt/dungeon-chunk](https://github.com/PriorityInterrupt/dungeon-chunk) - Chunky pixel art font for pixel perfect user interfaces.
 - [hulbart/fonts-poppins-vh](https://github.com/hulbart/fonts-poppins-vh) - 
-- [sahibjotsaggu/San-Francisco-Pro-Fonts](https://github.com/sahibjotsaggu/San-Francisco-Pro-Fonts) - The entire collection of San Francisco Pro Fonts
+- [barracudagouda/San-Francisco-Pro-Fonts](https://github.com/barracudagouda/San-Francisco-Pro-Fonts) - The entire collection of San Francisco Pro Fonts
 - [shaunsingh/SFMono-Nerd-Font-Ligaturized](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized) - Apple's SFMono font nerd-font patched and ligaturized
 - [Archive-Puma/virtuaverse-grub-theme](https://github.com/Archive-Puma/virtuaverse-grub-theme) - 
 - [extsalt/10000-font-collection](https://github.com/extsalt/10000-font-collection) - 
@@ -3363,7 +3364,7 @@
 - [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) - A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.
 - [msprev/panzer](https://github.com/msprev/panzer) - pandoc + styles
 - [jamditis/claude-skills-journalism](https://github.com/jamditis/claude-skills-journalism) - Claude Code skills for journalism, media, and academia - verification, FOIA, data journalism, academic writing, and more
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [qnorsten/twrp_device_google_pixels](https://github.com/qnorsten/twrp_device_google_pixels) - 
 - [DonBananas/MultiAgent-BrainEngine-SillyTavern](https://github.com/DonBananas/MultiAgent-BrainEngine-SillyTavern) - 6-agent cognitive proxy server for SillyTavern.
 - [civitai/sd_civitai_extension](https://github.com/civitai/sd_civitai_extension) - All of the Civitai models inside Automatic 1111 Stable Diffusion Web UI
@@ -3950,6 +3951,9 @@
 
 ## Rust 
 
+- [kenanpelit/margo](https://github.com/kenanpelit/margo) - A Rust + Smithay Wayland tiling compositor with tags — and a complete first-party desktop: GTK4 shell, lock screen, login manager and CLI tools.
+- [theHamdiz/mandara](https://github.com/theHamdiz/mandara) - A native Rust Wayland desktop shell with procedural wallpaper/look generators, 111 built-in plugins, a live design studio and optional offline AI control. 16 compositor drivers, Linux and FreeBSD, Nix
+- [Smithay/client-toolkit](https://github.com/Smithay/client-toolkit) - Smithay's toolkit for writing wayland clients
 - [spidero/jantar](https://github.com/spidero/jantar) - A light, modern desktop for Linux on Wayland, written in Rust: good-looking, quick on old computers, easy to make your own.
 - [wayle-rs/wayle](https://github.com/wayle-rs/wayle) - Wayland Elements -  A compositor agnostic shell with extensive customization
 - [orafaelfragoso/cupertino](https://github.com/orafaelfragoso/cupertino) - Cupertino: an Arch-based Linux distribution with its own Wayland desktop, written in Rust on Smithay. Install from a USB stick; signed packages and rollback.
@@ -4691,7 +4695,7 @@
 - [linkerlin/PUAX](https://github.com/linkerlin/PUAX) - 用来驯服AI Agent的效果绝佳的多角色 Prompt  SKILLs！
 - [kostja94/social-cards-skills](https://github.com/kostja94/social-cards-skills) - Programmatic OG & Twitter Card image generation for AI agents. 6 visual styles, Satori+resvg, AI image gen pipeline, Agent-Native content-aware workflow. 1200×630 + 1200×675px.
 - [usefolklore/folklore](https://github.com/usefolklore/folklore) - A decentralized cooperative memory & research layer for AI agents — collectively and cooperatively learning and advancing as a community.
-- [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) - Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
+- [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) - Extract the design system from any website in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
 - [edgexhq/opbento](https://github.com/edgexhq/opbento) - Make your Github Profile modern and trendy !
 - [Mubelotix/SimRepo](https://github.com/Mubelotix/SimRepo) - Better Github Star History charts, and repository recommendation engine
 - [kyechan99/capsule-render](https://github.com/kyechan99/capsule-render) - 🌈 Dynamic Coloful Image Render
